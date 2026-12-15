@@ -15,6 +15,7 @@ const middlewares = jsonServer.defaults();
 const allowedOrigins = [
   "http://localhost:5173",
   "https://movie-mania-silk.vercel.app",
+  "https://frameline.ulvii.dev",
 ];
 
 server.use(
