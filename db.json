@@ -6,7 +6,8 @@
       "genre": "Science Fiction",
       "artist": "Christopher Nolan",
       "year": 2010,
-      "coverImg": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_FMjpg_UX1000_.jpg"
+      "coverImg": "https://image.tmdb.org/t/p/w500/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
+      "overview": "A thief who steals secrets from inside people's dreams is offered one last job: plant an idea instead of stealing one. The deeper the team goes, the harder it is to tell which world is real."
     },
     {
       "id": "2",
@@ -14,7 +15,8 @@
       "genre": "Drama",
       "artist": "Frank Darabont",
       "year": 1994,
-      "coverImg": "https://m.media-amazon.com/images/M/MV5BNDE3ODcxYzMtY2YzZC00NmNlLWJiNDMtZDViZWM2MzIxZDYwXkEyXkFqcGdeQXVyNjAwNDUxODI@._V1_FMjpg_UX1000_.jpg"
+      "coverImg": "https://image.tmdb.org/t/p/w500/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
+      "overview": "Banker Andy Dufresne is sentenced to life for a murder he swears he did not commit. Over two decades in Shawshank prison he builds an unlikely friendship and quietly holds on to hope."
     },
     {
       "id": "3",
@@ -22,15 +24,17 @@
       "genre": "Crime",
       "artist": "Francis Ford Coppola",
       "year": 1972,
-      "coverImg": "https://cdn11.bigcommerce.com/s-lj8wphc2lt/products/0/images/1646/godfather-cover__18165.1669740310.1280.1280.jpg?c=2&_gl=1*13qsnbk*_ga*MTczNDMyMDMwNi4xNjY4NDU2ODA4*_ga_WS2VZYPC6G*MTY2OTczNzYxNC44LjEuMTY2OTc0MDMzOS40MS4wLjA."
+      "coverImg": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+      "overview": "The aging head of the Corleone crime family tries to hand his empire to his reluctant youngest son, Michael, who is drawn step by step into the life he wanted to escape."
     },
     {
       "id": "4",
       "title": "Pulp Fiction",
-      "genre": "Thriller",
+      "genre": "Crime",
       "artist": "Quentin Tarantino",
       "year": 1994,
-      "coverImg": "https://m.media-amazon.com/images/M/MV5BNGNhMDIzZTUtNTBlZi00MTRlLWFjM2ItYzViMjE3YzI5MjljXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_.jpg"
+      "coverImg": "https://image.tmdb.org/t/p/w500/vQWk5YBFWF4bZaofAbv0tShwBvQ.jpg",
+      "overview": "Two hitmen, a boxer on the run, a gangster's wife and a pair of diner robbers cross paths in a string of darkly funny, out-of-order stories set in Los Angeles."
     },
     {
       "id": "5",
@@ -38,7 +42,8 @@
       "genre": "Action",
       "artist": "Christopher Nolan",
       "year": 2008,
-      "coverImg": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_FMjpg_UX1000_.jpg"
+      "coverImg": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+      "overview": "Batman, Lieutenant Gordon and district attorney Harvey Dent move to dismantle Gotham's mob, until the Joker arrives and pushes the city, and its hero, to the breaking point."
     },
     {
       "id": "6",
@@ -46,15 +51,17 @@
       "genre": "Drama",
       "artist": "Robert Zemeckis",
       "year": 1994,
-      "coverImg": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvxY-v3jqcL0Z01G-KuVR_3h1sxRPUctyrKg&s"
+      "coverImg": "https://image.tmdb.org/t/p/w500/Cw4hIUIAmSYfK9QfaUW5igp9La.jpg",
+      "overview": "A kind-hearted man from Alabama drifts through three decades of American history, from Vietnam to ping-pong diplomacy, while never forgetting his childhood love, Jenny."
     },
     {
       "id": "7",
       "title": "The Matrix",
       "genre": "Science Fiction",
-      "artist": "Lana Wachowski, Lilly Wachowski",
+      "artist": "The Wachowskis",
       "year": 1999,
-      "coverImg": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfSjSWOCaw5dnDL2GT1zFd9RMCgUGw5Q2Cfg&s"
+      "coverImg": "https://image.tmdb.org/t/p/w500/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
+      "overview": "Hacker Neo learns that the world he knows is a simulation built by machines, and joins a small band of rebels fighting to free humanity from it."
     },
     {
       "id": "8",
@@ -62,15 +69,17 @@
       "genre": "Science Fiction",
       "artist": "Christopher Nolan",
       "year": 2014,
-      "coverImg": "https://m.media-amazon.com/images/M/MV5BZjdkOTU3MDktN2IxOS00OGEyLWFmMjktY2FiMmZkNWIyODZiXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_.jpg"
+      "coverImg": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+      "overview": "With crops failing and Earth running out of time, a former pilot leads a mission through a wormhole to find humanity a new home, leaving his daughter behind."
     },
     {
       "id": "9",
       "title": "Oppenheimer",
-      "genre": "Biography, Drama, History",
+      "genre": "Historical",
       "artist": "Christopher Nolan",
       "year": 2023,
-      "coverImg": "https://m.media-amazon.com/images/M/MV5BMDBmYTZjNjUtN2M1MS00MTQ2LTk2ODgtNzc2M2QyZGE5NTVjXkEyXkFqcGdeQXVyNzAwMjU2MTY@._V1_FMjpg_UX1000_.jpg"
+      "coverImg": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "overview": "The story of J. Robert Oppenheimer, the physicist who led the Manhattan Project, and the personal and political cost of building the atomic bomb."
     },
     {
       "id": "10",
@@ -78,7 +87,8 @@
       "genre": "Action",
       "artist": "Ridley Scott",
       "year": 2000,
-      "coverImg": "https://m.media-amazon.com/images/M/MV5BMDliMmNhNDEtODUyOS00MjNlLTgxODEtN2U3NzIxMGVkZTA1L2ltYWdlXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_.jpg"
+      "coverImg": "https://image.tmdb.org/t/p/w500/aDb548BOkFfI4nFm0kx8A3Ezh7H.jpg",
+      "overview": "Betrayed by the emperor's ambitious son, Roman general Maximus is sold into slavery and fights his way through the arena toward revenge."
     },
     {
       "id": "11",
@@ -86,7 +96,8 @@
       "genre": "Thriller",
       "artist": "Bong Joon-ho",
       "year": 2019,
-      "coverImg": "https://m.media-amazon.com/images/M/MV5BYWZjMjk3ZTItODQ2ZC00NTY5LWE0ZDYtZTI3MjcwN2Q5NTVkXkEyXkFqcGdeQXVyODk4OTc3MTY@._V1_.jpg"
+      "coverImg": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+      "overview": "A struggling family schemes its way into jobs with a wealthy household, one by one, until a hidden secret in the house turns the con into something far darker."
     },
     {
       "id": "12",
@@ -94,39 +105,170 @@
       "genre": "Drama",
       "artist": "David Fincher",
       "year": 1999,
-      "coverImg": "https://m.media-amazon.com/images/M/MV5BMmEzNTkxYjQtZTc0MC00YTVjLTg5ZTEtZWMwOWVlYzY0NWIwXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_FMjpg_UX1000_.jpg"
+      "coverImg": "https://image.tmdb.org/t/p/w500/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
+      "overview": "An insomniac office worker and a reckless soap salesman start an underground fight club that grows into something much more dangerous."
     },
     {
       "id": "13",
       "title": "The Social Network",
-      "genre": "Biography, Drama",
+      "genre": "Drama",
       "artist": "David Fincher",
       "year": 2010,
-      "coverImg": "https://m.media-amazon.com/images/M/MV5BMTM2ODk0NDAwMF5BMl5BanBnXkFtZTcwNTM1MDc2Mw@@._V1_.jpg"
+      "coverImg": "https://image.tmdb.org/t/p/w500/n0ybibhJtQ5icDqTp8eRytcIHJx.jpg",
+      "overview": "In a Harvard dorm room, Mark Zuckerberg builds the website that becomes Facebook, and loses friends and faces lawsuits along the way."
     },
     {
       "id": "14",
       "title": "The Prestige",
-      "genre": "Drama, Mystery, Sci-Fi",
+      "genre": "Thriller",
       "artist": "Christopher Nolan",
       "year": 2006,
-      "coverImg": "https://m.media-amazon.com/images/M/MV5BMjA4NDI0MTIxNF5BMl5BanBnXkFtZTYwNTM0MzY2._V1_.jpg"
+      "coverImg": "https://image.tmdb.org/t/p/w500/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg",
+      "overview": "Two rival magicians in Victorian London turn a professional feud into an obsession, each willing to sacrifice anything for the ultimate trick."
     },
     {
       "id": "15",
       "title": "Mad Max: Fury Road",
-      "genre": "Action, Adventure, Sci-Fi",
+      "genre": "Action",
       "artist": "George Miller",
       "year": 2015,
-      "coverImg": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10854488_p_v8_ac.jpg"
+      "coverImg": "https://image.tmdb.org/t/p/w500/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg",
+      "overview": "In a desert wasteland, drifter Max teams up with the rebel driver Furiosa to escort five women away from a tyrant in a relentless two-hour chase."
     },
     {
       "id": "16",
-      "title": "Ataturk 1881-1919",
-      "genre": "Biography, Drama, History",
+      "title": "Atatürk 1881-1919",
+      "genre": "Historical",
       "artist": "Mehmet Ada Öztekin",
       "year": 2023,
-      "coverImg": "https://im.haberturk.com/2023/11/05/489c946166f804b30d868675bacda156_640x640.jpg"
+      "coverImg": "https://image.tmdb.org/t/p/w500/fVebJc8quJGZPGRRNrQpb54xdw1.jpg",
+      "overview": "The early life of Mustafa Kemal, from his childhood in Thessaloniki to the battlefields that shaped him, up to the start of the Turkish War of Independence."
+    },
+    {
+      "id": "17",
+      "title": "Spirited Away",
+      "genre": "Fantasy",
+      "artist": "Hayao Miyazaki",
+      "year": 2001,
+      "coverImg": "https://image.tmdb.org/t/p/w500/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
+      "overview": "Ten-year-old Chihiro wanders into a world of spirits, where her parents are turned into pigs and she must work in a bathhouse for gods to save them."
+    },
+    {
+      "id": "18",
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "genre": "Fantasy",
+      "artist": "Peter Jackson",
+      "year": 2001,
+      "coverImg": "https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
+      "overview": "The young hobbit Frodo inherits a ring of terrible power and sets out with eight companions to destroy it before the Dark Lord Sauron can reclaim it."
+    },
+    {
+      "id": "19",
+      "title": "Raiders of the Lost Ark",
+      "genre": "Adventure",
+      "artist": "Steven Spielberg",
+      "year": 1981,
+      "coverImg": "https://image.tmdb.org/t/p/w500/ceG9VzoRAVGwivFU403Wc3AHRys.jpg",
+      "overview": "Archaeologist Indiana Jones races Nazi agents across the globe to find the Ark of the Covenant before its power falls into the wrong hands."
+    },
+    {
+      "id": "20",
+      "title": "Jurassic Park",
+      "genre": "Adventure",
+      "artist": "Steven Spielberg",
+      "year": 1993,
+      "coverImg": "https://image.tmdb.org/t/p/w500/oU7Oq2kFAAlGqbU4VoAE36g4hoI.jpg",
+      "overview": "A billionaire invites scientists to preview his island theme park of cloned dinosaurs, and the tour goes badly wrong when the power fails during a storm."
+    },
+    {
+      "id": "21",
+      "title": "The Grand Budapest Hotel",
+      "genre": "Comedy",
+      "artist": "Wes Anderson",
+      "year": 2014,
+      "coverImg": "https://image.tmdb.org/t/p/w500/eWdyYQreja6JGCzqHWXpWHDrrPo.jpg",
+      "overview": "The legendary concierge of a grand European hotel and his loyal lobby boy are caught up in the theft of a priceless painting and a fight over a family fortune."
+    },
+    {
+      "id": "22",
+      "title": "Groundhog Day",
+      "genre": "Comedy",
+      "artist": "Harold Ramis",
+      "year": 1993,
+      "coverImg": "https://image.tmdb.org/t/p/w500/gCgt1WARPZaXnq523ySQEUKinCs.jpg",
+      "overview": "A cynical TV weatherman covering a small-town festival finds himself living the same day over and over, with no idea how to make it stop."
+    },
+    {
+      "id": "23",
+      "title": "Get Out",
+      "genre": "Horror",
+      "artist": "Jordan Peele",
+      "year": 2017,
+      "coverImg": "https://image.tmdb.org/t/p/w500/tFXcEccSQMf3lfhfXKSU9iRBpa3.jpg",
+      "overview": "Chris visits his girlfriend's parents for the weekend. Their warm welcome starts to feel wrong, and what he uncovers is worse than he could have imagined."
+    },
+    {
+      "id": "24",
+      "title": "The Shining",
+      "genre": "Horror",
+      "artist": "Stanley Kubrick",
+      "year": 1980,
+      "coverImg": "https://image.tmdb.org/t/p/w500/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg",
+      "overview": "A writer takes a winter caretaker job at an isolated mountain hotel with his wife and son, and the hotel slowly drives him to madness."
+    },
+    {
+      "id": "25",
+      "title": "Alien",
+      "genre": "Horror",
+      "artist": "Ridley Scott",
+      "year": 1979,
+      "coverImg": "https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
+      "overview": "The crew of a commercial spaceship answers a distress signal and brings aboard a deadly creature that starts hunting them one by one."
+    },
+    {
+      "id": "26",
+      "title": "The Silence of the Lambs",
+      "genre": "Thriller",
+      "artist": "Jonathan Demme",
+      "year": 1991,
+      "coverImg": "https://image.tmdb.org/t/p/w500/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg",
+      "overview": "FBI trainee Clarice Starling seeks the help of the brilliant, imprisoned killer Dr. Hannibal Lecter to catch another serial killer on the loose."
+    },
+    {
+      "id": "27",
+      "title": "Se7en",
+      "genre": "Thriller",
+      "artist": "David Fincher",
+      "year": 1995,
+      "coverImg": "https://image.tmdb.org/t/p/w500/191nKfP0ehp3uIvWqgPbFmI4lv9.jpg",
+      "overview": "Two detectives, one about to retire and one just arrived, hunt a killer who stages each murder after one of the seven deadly sins."
+    },
+    {
+      "id": "28",
+      "title": "Goodfellas",
+      "genre": "Crime",
+      "artist": "Martin Scorsese",
+      "year": 1990,
+      "coverImg": "https://image.tmdb.org/t/p/w500/9OkCLM73MIU2CrKZbqiT8Ln1wY2.jpg",
+      "overview": "The true story of Henry Hill, who grows up idolizing the mob and rises through its ranks over three decades, until it all starts to fall apart."
+    },
+    {
+      "id": "29",
+      "title": "Schindler's List",
+      "genre": "Historical",
+      "artist": "Steven Spielberg",
+      "year": 1993,
+      "coverImg": "https://image.tmdb.org/t/p/w500/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg",
+      "overview": "German businessman Oskar Schindler saves more than a thousand Jewish refugees during the Holocaust by employing them in his factories."
+    },
+    {
+      "id": "30",
+      "title": "Dune: Part Two",
+      "genre": "Science Fiction",
+      "artist": "Denis Villeneuve",
+      "year": 2024,
+      "coverImg": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+      "overview": "Paul Atreides unites with Chani and the Fremen to take revenge on those who destroyed his family, while a prophecy pulls him toward a future he fears."
     }
   ],
   "users": [
